@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "746798679025",
+    "project_id": "library-ca094",
+    "storage_bucket": "library-ca094.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746798679025:android:4543cbcf5766951ce87a50",
+        "android_client_info": {
+          "package_name": "com.example.library_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaIL912XRpRaQBlibvbtfYsutMQEe_2Uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
